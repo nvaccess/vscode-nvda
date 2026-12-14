@@ -11,10 +11,10 @@
                 "_DEBUG",
                 "UNICODE",
                 "_CRT_SECURE_NO_DEPRECATE",
-                "_WIN32_WINNT=_WIN32_WINNT_WINBLUE"
+                "_WIN32_WINNT=_WIN32_WINNT_WIN10"
             ],
             "intelliSenseMode": "msvc-x64",
-            "cppStandard": "c++17"
+            "cppStandard": "c++20"
         }
     ],
     "version": 4
