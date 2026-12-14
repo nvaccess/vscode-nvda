@@ -5,7 +5,7 @@
 	"recommendations": [
 		"ms-vscode.cpptools",
 		"ms-python.python",
-		"ms-python.vscode-pylance",
+		"astral-sh.ty",
 		"cschlosser.doxdocgen",
 		"davidanson.vscode-markdownlint",
 		"ms-vscode.powershell",

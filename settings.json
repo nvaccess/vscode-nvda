@@ -1,15 +1,6 @@
 {
     "editor.accessibilitySupport": "on",
     "ruff.enable": true,
-    "python.autoComplete.extraPaths": [
-        "source",
-        "miscDeps/python"
-    ],
-    "python.analysis.extraPaths": [
-        "source",
-        "miscDeps/python"
-    ],
-    "python.analysis.stubPath": "${workspaceFolder}/.vscode/typings",
     "files.insertFinalNewline": true,
     "files.trimFinalNewlines": true,
     "files.eol": "\n",
@@ -28,8 +19,6 @@
     "[python]": {
         "editor.defaultFormatter": "charliermarsh.ruff"
     },
-    "python.analysis.autoImportCompletions": true,
-    "python.analysis.importFormat": "relative",
     "terminal.integrated.profiles.windows": {
         "64bit NVDA (PowerShell)": {
             "source": "PowerShell",
